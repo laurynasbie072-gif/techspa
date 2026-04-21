@@ -1,6 +1,6 @@
 # TechSpa
 
-**Svetainė:** https://techspa.lt
+<p><strong>Svetainė:</strong> <a href="https://techspa.lt" target="_blank">TechSpa workation Lietuvoje</a></p>
 
 ## Apie TechSpa
 
